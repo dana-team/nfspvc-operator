@@ -65,7 +65,7 @@ jobs:
         run: make deploy IMG=${IMAGE_REGISTRY}/nfspvc-operator-system:test-${GITHUB_REF##*/}
 
       - name: Await controller to be ready
-        uses: jupyterhub/action-k8s-await-workloads@v3.0.2
+        uses: jupyterhub/action-k8s-await-workloads@v3.1.1
         with:
           workloads: ""
           namespace: "nfspvc-operator-system"
